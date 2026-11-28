@@ -22,3 +22,11 @@ and newer customers.
 ## Run it
     pip install -r requirements.txt
     streamlit run app.py
+
+
+## App preview
+### High-risk customer
+![High-risk customer](high_risk.png)
+
+### Low-risk customer
+![Low-risk customer](low_risk.png)
